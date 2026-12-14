@@ -1,0 +1,8 @@
+{
+  "appId": "com.gumballaudio.app",
+  "appName": "Gumball Audio",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}

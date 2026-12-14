@@ -1,0 +1,17 @@
+{
+  "name": "Gumball Audio",
+  "short_name": "Gumball Audio",
+  "description": "100% Offline Music Player with Gumball Mode, Auto-Roll, and Saved Order.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0f1a",
+  "theme_color": "#0c0f1a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
